@@ -76,4 +76,4 @@ INSERT INTO members (name, email, phone, address) VALUES
 
 -- Insert admin user (password: admin123)
 INSERT INTO users (username, password, email, role) VALUES
-('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin@library.com', 'admin'); 
+('admin', '$2y$10$92IO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin@library.com', 'admin'); -- password: admin123
